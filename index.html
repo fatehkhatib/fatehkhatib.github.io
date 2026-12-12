@@ -83,7 +83,7 @@
 
     <p>Rakah Prayer Counter is designed to work entirely on your device. This policy explains exactly what the app accesses and why.</p>
 
-    <p>The app counts your rak'ahs and sajdahs (prostrations) in one of three ways, which you choose: with the phone on the floor <strong>by distance</strong> or <strong>by light</strong>, both using the front camera, or with the phone <strong>in your pocket</strong>, using its motion sensors and no camera at all.</p>
+    <p>The app counts your rak'ahs and sajdahs (prostrations) in one of three ways, which you choose: with the phone on the floor <strong>by distance</strong> or <strong>by light</strong>, both using the front camera, or with the phone <strong>in your pocket</strong>, using its motion sensors and no camera at all. It can also find prayers you prayed with the phone in your pocket without starting them.</p>
 
     <h2>Camera</h2>
     <p>When you pray with the phone on the floor, Rakah Prayer Counter uses your device's front camera to count your sajdahs.</p>
@@ -99,13 +99,31 @@
     <p>When you choose In Pocket, the app counts with the phone in your pocket instead of the camera. While that prayer is running, and with your permission for Motion &amp; Fitness, it reads the phone's motion sensors (accelerometer and gyroscope) and, where available, its barometer, to tell standing, bowing, sajdah and sitting apart.</p>
     <ul>
       <li>These readings are processed instantly, on your device, only to count your prayer. They are never transmitted.</li>
-      <li>So that you can open Review Prayer, a simple outline of how the phone tilted during that prayer is kept on your device for ten hours and then deleted automatically.</li>
-      <li>The app does not read motion data when you are not praying with In Pocket, and it does not use Apple Health.</li>
+      <li>So that you can open Review Prayer, a simple outline of how the phone tilted during that prayer is kept on your device for seven days and then deleted automatically.</li>
+      <li>The app does not use Apple Health.</li>
+    </ul>
+
+    <h2>Prayers Found Automatically</h2>
+    <p>So that it can find a prayer you prayed with the phone in your pocket without starting it, the app asks iOS to keep a record of the phone's accelerometer (movement only, no location), using the same Motion &amp; Fitness permission. This is <strong>on by default</strong> and you can turn it off at any time in Settings → Find Prayers Automatically; turning it off deletes the motion the app has saved.</p>
+    <ul>
+      <li>The motion is analyzed only on your device, to find the rak'ahs and sajdahs of a prayer. It is kept only for about a day, in the app's cache (not in backups), and is never transmitted.</li>
+      <li>When a prayer is found and you save it, the same simple outline as Review Prayer is kept for seven days.</li>
+      <li>iOS lets the app record for only 12 hours after it was last opened, so the app uses Background App Refresh to renew the recording and to check whether a prayer reminder is still needed. Nothing is sent anywhere when it does.</li>
     </ul>
 
     <h2>Location</h2>
     <p>Rakah Prayer Counter uses your device's location, with your permission, to calculate accurate local prayer times (Fajr, Dhuhr, Asr, Maghrib, Isha) so it can correctly label and organize your prayer history. Prayer times are calculated entirely on your device using standard astronomical formulas — your location is never sent to any server or third party. It's cached locally on your device so it doesn't need to be requested repeatedly.</p>
     <p>If you use the Qibla direction, the app also reads your device's compass, on your device, to point toward the Kaaba. The app's Home Screen widget uses the same prayer-time settings to show your next prayer; they are shared only between the app and its widget on your device.</p>
+
+    <h2>Steps to the Mosque</h2>
+    <p>Steps to the Mosque is <strong>off by default</strong>. If you turn it on, you save your home and your mosque, and after a prayer at the mosque the app offers to add your walk from home to your Journey to Mecca. It never adds a walk without asking you.</p>
+    <ul>
+      <li>Your home and mosque are stored only on your device.</li>
+      <li>The step count of the walk comes from the step history iOS already keeps on your iPhone (Motion &amp; Fitness).</li>
+      <li>When you start a prayer in the app, it may read your location once to tell whether you are at your mosque.</li>
+      <li>Only if you also turn on "Know when I leave home and reach the mosque" does the app ask for "Always" location permission. iOS then tells the app when you leave home and when you reach your mosque (it does not track your route). These times are kept on your device for one week.</li>
+      <li>None of this is ever transmitted.</li>
+    </ul>
 
     <h2>Prayer History</h2>
     <p>Your prayer records are stored locally on your device only: prayer name, date, duration, and rak'ah/sajdah counts, together with how each prayer was counted — by distance, by light or in your pocket — the room's brightness level, the count before any correction you made, and when each sajdah occurred. The app uses these details only on your device, to count more accurately over time.</p>
